@@ -1,0 +1,23 @@
+{
+  "name": "x-ads-skills",
+  "displayName": "X Ads - Automations.app",
+  "version": "1.0.0",
+  "description": "12 read-only X Ads (Twitter Ads) skills for campaign planning, delivery, creative, audiences, conversion tracking, attribution, and optimization.",
+  "author": {
+    "name": "Automations.app",
+    "url": "https://automations.app/"
+  },
+  "homepage": "https://automations.app/",
+  "supportUrl": "https://automations.app/",
+  "icon": "./.claude-plugin/icon.png",
+  "license": "MIT",
+  "keywords": [
+    "X Ads",
+    "Twitter Ads",
+    "paid social",
+    "campaign optimization",
+    "conversion tracking",
+    "attribution",
+    "Claude skills"
+  ]
+}
